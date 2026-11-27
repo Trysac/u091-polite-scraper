@@ -1,7 +1,6 @@
 # polite-scraper
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-polite-scraper)](https://pypi.org/project/trysac-polite-scraper/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-polite-scraper)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u091-polite-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u091-polite-scraper/actions/workflows/ci.yml)
 
 Fetch web pages politely with RFC 9309 robots.txt, per-host pacing, conditional caching, SSRF guards, size limits and text extraction.
@@ -12,10 +11,12 @@ Scripts that read a few web pages often ignore robots.txt, request hosts in quic
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-polite-scraper
+pip install "git+https://github.com/Trysac/u091-polite-scraper"
 # or
-uv add trysac-polite-scraper
+uv add "git+https://github.com/Trysac/u091-polite-scraper"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
