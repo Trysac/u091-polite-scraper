@@ -23,7 +23,7 @@
 
 ## Supply chain
 
-No runtime dependencies. Dependabot runs weekly, GitHub Actions are pinned to major versions, and workflow permissions are minimal. `gitleaks` runs locally and in CI, and `.env` files are git-ignored.
+No runtime dependencies. GitHub Actions are pinned to major versions, and workflow permissions are minimal. `gitleaks` runs locally and in CI, and `.env` files are git-ignored.
 
 ## Publishing
 
